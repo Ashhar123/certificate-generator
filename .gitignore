@@ -1,0 +1,5 @@
+output/
+debug_thresh.png
+test_cert.png
+__pycache__/
+*.csv
