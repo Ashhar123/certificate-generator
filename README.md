@@ -14,7 +14,7 @@ A Python script that automatically detects the name underline on a certificate t
 - `opencv-python`
 
 > **Note:** The script currently uses the Windows font path `C:/Windows/Fonts/georgia.ttf`. If you run it on macOS or Linux, update the font path inside `main.py` to a `.ttf` font available on your system.
-
+## If you like the project Please [Buy Me a Coffee](https://buymeacoffee.com/ashhar996ar)
 ## Project Structure
 ```text
 Certificate_Automation/
